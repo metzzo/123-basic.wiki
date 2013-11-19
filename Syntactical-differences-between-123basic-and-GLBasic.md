@@ -18,6 +18,8 @@ NEXT
 ```
 
 # Array brackets not needed
+State: Implemented
+
 When passing arrays as an argument to a function GLB needs you to use `[]`. 123basic does this automatically for you.
 ```
 LOCAL arr[]
