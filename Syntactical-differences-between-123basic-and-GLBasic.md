@@ -1,4 +1,4 @@
-# Extended FOR Syntax
+## Extended FOR Syntax
 State: Implemented
 
 Additionally to the classic `FOR i = 0 TO 10`, 123basic supports a UNTIL version of this syntax `FOR i = 0 UNTIL 10`, which does basically the same but excludes the last number (instead of 0-10 it goes 0-9). This is very helpful when iterating over an array or something similar but not intending to use "-1".
@@ -17,7 +17,7 @@ FOR i = 0 UNTIL LEN(arr[]) // the -1 is not needed
 NEXT
 ```
 
-# Array brackets not needed
+## Array brackets not needed
 State: Implemented
 
 When passing arrays as an argument to a function GLB needs you to use `[]`. 123basic does this automatically for you.
