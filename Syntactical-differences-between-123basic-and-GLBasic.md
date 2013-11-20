@@ -26,3 +26,45 @@ LOCAL arr[]
 STDOUT LEN(arr[]) // classic
 STDOUT LEN(arr) // new
 ```
+## Function brackets not always needed
+State: Implemented
+
+When calling a function , the brackets are not needed if the return value is not used. Same applies to FUNCTION in TYPEs or SUBs.
+```
+myAwesomeFunction // this is valid
+// LOCAL whatIsTheAnswer = myAwesomeFunction // this is invalid, because the return value is used.
+FUNCTION myAwesomeFunction:
+   RETURN 42 // answer for everything
+ENDFUNCTION
+```
+
+## OOP
+State: Implemented
+
+123basic takes the FUNCTION in TYPEs mechanic of GLBasic and takes it to a new level: Object Oriented Programming. Inheritance has been implemented, which allows easy translations of real world object structures into programming structures. Additionally there is the feature of method overloading and ABSTRACT methods, which are intended to extend the function of existing methods (FUNCTION in TYPEs in GLB).
+
+```
+TYPE Vehicle
+    X; Y
+    ABSTRACT FUNCTION Update: // this function is abstract, so no implementation required, but this also means, that if you extend a VEHICLE, you have to override this FUNCTION
+    FUNCTION Render:
+        DRAWRECT X, Y, 10, 10, RGB(255,0,0)
+    ENDFUNCTION
+ENDTYPE
+
+TYPE Car EXTENDS Vehicle
+    FUNCTION Update:
+        // driving logic here
+    ENDFUNCTION
+    FUNCTION Render:
+        DRAWRECT X+10,Y+10,100,100,RGB(0,0,255)
+        super.Render // super allows access to objects lower in the inheritance hiarchy
+    ENDFUNCTION
+ENDTYPE
+LOCAL c AS Car
+LOCAL v AS Vehicle
+v = c // valid, because a Car is always a Vehicle
+// c = v // invalid, because a Vehicle is not required to be a car
+c.Render // renders 2 rects
+v.Render // throws runtime exception, because Vehicle is an abstract TYPE
+```
