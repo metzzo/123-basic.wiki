@@ -1,3 +1,5 @@
+All the changes to the 123basic syntax do not break backwards compability to GLB. All GLB source code can be compiled by the 123basic compiler.
+
 ## Extended FOR Syntax
 State: Implemented
 
