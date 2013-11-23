@@ -70,3 +70,5 @@ v = c // valid, because a Car is always a Vehicle
 c.Render // renders 2 rects
 v.Render // throws runtime exception, because Vehicle is an abstract TYPE
 ```
+## Unsupported commands
+`KEYWAIT``MOUSEWAIT`,...
