@@ -70,5 +70,11 @@ v = c // valid, because a Car is always a Vehicle
 c.Render // renders 2 rects
 v.Render // throws runtime exception, because Vehicle is an abstract TYPE
 ```
-## Unsupported commands
-`KEYWAIT``MOUSEWAIT`,...
+
+## HTML5/JS Limitations
+* ALPHAMODE -X does the same as ALPHAMODE +X
+* POLYVECTOR is slow and does not support gradients
+* LOADSPRITE / LOADANIM is asynchronous, which means they are not available until GLB_ON_LOOP.
+* Your main loop has to be in a `GLB_ON_LOOP` sub. Displaying a loading screen can be done with `GLB_ON_LOADING`
+* Avoid `GOTO`/`BYREF`/`ALIAS` if performance is an issue. These features need to be emulated which is very slow.
+* `KEYWAIT` / `MOUSEWAIT` is not supported by HTML5, because of the callback based nature of HTML5
