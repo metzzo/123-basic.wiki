@@ -4,7 +4,7 @@ This article aims to explain how to call 123basic functions from JS and call JS 
 Given the scenario you want to call some super fancy JS function that does not exist in 123basic. To achieve this 123basic has introduced so called `NATIVE FUNCTION`s. These simply tell the compiler that some function exists, but the compiler does modify them in any way or implement it.
 
 ```
-?IMPORT "mySuperAwesomeFunction.js"
+REQUIRE "mySuperAwesomeFunction.js" // include some fancy js file
 NATIVE FUNCTION mySuperAwesomeFunction: hello$, mello%
 mySuperAwesomeFunction("Hello", 102)
 ```
