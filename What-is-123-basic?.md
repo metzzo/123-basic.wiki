@@ -15,6 +15,9 @@ The compiler itself is very advanced and is theoretically able to compile ever G
 * Callback function (CALLBACK)
 * Data blocks (DATA)
 
+123 basic can be easily extended to support other targets and/or output languages. An experimental C# compiler is already built.
+
+
 # Framework Features
 * Advanced 2D sprite and animation drawing
 * Bitmap fonts
@@ -23,4 +26,3 @@ The compiler itself is very advanced and is theoretically able to compile ever G
 * Wide range of input devices (Mouse, Keyboard, Joystick)
 * Math, String, INI, Array support
 
-123 basic can be easily extended to support other targets and/or output languages. An experimental C# compiler is already built.
