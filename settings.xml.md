@@ -5,6 +5,9 @@ This file located at `123basic.app/Target/settings.xml` tells the compiler what 
 ## targets
 This is the root node which contains multiple `<target>` tags.
 
+## header
+The  `<header>` tag adds a header to the compiled source. This is a file that is included to the beginning of every 123basic project.
+
 ## target
 The `<target>` tag introduces a new target to the compiler. This tag may contain `<template>`, `<lib>`, `<extension>`, `<file>` or `<action>` tags.
 
